@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 tools/assets.json 的 pack 清单（file/size/sha256）；依赖 python3 与 GitHub assets release
+# [OUTPUT]: 把语音模型、HDRI、乐器采样库下载解包到 core/tts/、core/assets/polyhaven/、core/audio/instruments/
+# [POS]: tools/ 的唯一资产下载器。fetch.sh 拉取大文件，release.py 打包上传，方向相反。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Download large assets that are not in git, from the "assets" release on GitHub.
 # An interrupted download resumes when you run the same command again. It needs about 2.2x the pack's size
 # in free disk space (the download, then the unpacked files).

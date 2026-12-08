@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 git 追踪文件、styles/*/STYLE.md 与 style.json、GitHub CLI（gh，供 upload/verify）
+# [OUTPUT]: 提供 check/pack/upload/verify：守 git 体积、打资产包、写 tools/assets.json、上传并校验 releases
+# [POS]: tools/ 的唯一发布守门员。release.py 管 releases，directory.py 管目录版构建。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Maintainer tool: keep git small, put films and large assets on GitHub Releases.
 
   python3 tools/release.py check [--strict] [slug ...]

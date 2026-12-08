@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 styleboard/catalog.json（哪些风格有片）、styleboard/site_config.py 的 FILMS_REPO、.release/web 的 web cuts
+# [OUTPUT]: 把各风格的 web cut 同步进 films 仓库检出，并写回 styleboard/films_repo.json
+# [POS]: tools/ 的唯一 films 仓库同步器。publish.sh 之后跑，push 之前跑。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The films repository (styleboard/site_config.py: FILMS_REPO, served by its own GitHub Pages at FILMS_BASE): the styles' 720p demo
 # films, which the site's pages play. They are too many for the site itself (GitHub Pages documents 1 GB per site); OPUSCAR 98 and
 # the thank-you films stay in the site. Run it after tools/publish.sh, which makes the web cuts (tools/web_cuts.sh, .release/web).

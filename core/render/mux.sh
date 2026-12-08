@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 ffmpeg 7+ 与 ffprobe；输入 video.mp4 与 mix.wav
+# [OUTPUT]: 命令行工具，输出混流成片 out.mp4，音频两遍 loudnorm 至 -14 LUFS
+# [POS]: render/ 的混流件。video.mjs 只出无声视频，它负责音画合成。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Mux the finished film: mux.sh video.mp4 mix.wav out.mp4 [fps] [grain]
 # Video is output at the target frame rate (held segments get duplicated frames automatically); grain = grain strength (default 2, 0 = none; use 0 for pixel/vector styles)
 # Audio: two-pass loudnorm → −14 LUFS / TP −1.2 (a single pass is off by about 0.5 LU), then a 4× oversampled limiter at −1.6 dBFS (its look-ahead compensated), because AAC encoding adds

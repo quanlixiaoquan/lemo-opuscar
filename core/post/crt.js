@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 WebGL2；调用方传入 scene/glow 两块 2D 画布
+// [OUTPUT]: 导出 makePost，CRT/录像带后期渲染器
+// [POS]: post/ 的唯一文件。three/post.js 管 3D 后期，它管 2D 录像带质感。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Shared CRT / videotape post-processing (from cel-anime-80s, restrained parameter set). Usage:
 //   const post = makePost(outputCanvas); post.render(sceneCanvas, glowCanvas|null, frame, subsCanvas|null, {scan:.18, ...parameter overrides})
 //   power<1 = CRT power-on animation; track>0 = tape tracking noise; scan=0,grille=0 gives just the glow/bleed

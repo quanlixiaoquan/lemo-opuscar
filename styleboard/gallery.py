@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 site_config.py 的地址常量
+# [OUTPUT]: 提供站点与 README 共用的文案与数据：分类描述 CAT_DESC、旧锚点 OLD_ANCHORS、最新风格 NEW、JSON-LD 作者、安装命令、长片 FEATURE
+# [POS]: styleboard/ 的共用词库。build.py、pages.py、sitedata.py 与 art/readme.mjs 都读它；页面本身在 pages.py/home.py。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Words and data the site and the README share. The pages themselves are styleboard/pages.py and home.py; the settings a fork
 # changes are in styleboard/site_config.py. Read by build.py (the README's stations and thank-you cards, styleboard/anchors.json),
 # styleboard/art/readme.mjs, pages.py and sitedata.py. Text that style.json doesn't hold (use tags, Chinese for "uses", one line on

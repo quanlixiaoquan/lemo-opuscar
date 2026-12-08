@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 site_config.py、gallery.py、home.py、media.py 的媒体位置、sitedata.py 的站点数据
+# [OUTPUT]: 生成全部站点页面：首页、99 个风格页、opuscar98、thanks、404、sitemap.xml、llms.txt、搜索索引
+# [POS]: styleboard/ 的整站渲染器。build.py --site 调 build_site()；它不生成媒体，缺媒体即停建。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The site (GitHub Pages), in English at / and in Chinese at /zh/, every page with its twin. build_site() is what
 # python3 styleboard/build.py --site <dir> --films <dir> --media <dir> runs:
 #   index.html          the Workbench: the long take along the bench, one station per category (home.py)

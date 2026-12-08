@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# [INPUT]: 依赖仓库根目录的 git 追踪文件、guides、core/、tools/、styles/；依赖 MAINTAINING.md 的 Directory edition 约定
+# [OUTPUT]: 在 .release/directory/ 生成自包含的目录版插件（guides、STYLE.md/style.json/DEMO.md、core/、tools 随插件走）
+# [POS]: tools/ 的唯一构建器。directory.py 产出插件包，release.py 管发布，互不重叠。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Build the Claude plugin directory edition of Lemo-Opuscar from main.
 
     python3 tools/directory.py <version>                 build into .release/directory/

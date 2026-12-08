@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 numpy/soundfile/soxr/scipy；依赖 sfx.py 的 SR/add/limit；读 instruments/index.json
+# [OUTPUT]: 导出 note/hit/render/seed，单音单声道，render 出立体声
+# [POS]: audio/ 的采样乐器件。pluck.py 管物理建模，它管真实采样。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Sampled instruments (offline, numpy/soxr): load CC0/CC-BY real-instrument samples by name, with automatic transposition / velocity layers / round-robin / sustain looping.
 Every note/hit returns mono float32 @ SR; render returns stereo (N,2). Usage: see INSTRUMENTS.md.
 

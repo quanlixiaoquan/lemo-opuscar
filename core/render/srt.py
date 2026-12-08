@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 cues.json（[{t0, t1, text}]）
+# [OUTPUT]: 命令行工具，写 .srt 字幕文件，相邻重叠自动截断
+# [POS]: render/ 的字幕导出件。与 events.mjs 的事件列表无关。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Export subtitles: python core/render/srt.py cues.json out.srt
 cues.json = [{"t0": 1.2, "t1": 3.4, "text": "..."}, ...] (written by the film itself: e.g. save the timeline that drives the page's subtitles as JSON unchanged, so the .srt matches the on-screen subtitle intervals;
   what events.mjs exports is {dur, ev} (sound-effect events), not subtitles)

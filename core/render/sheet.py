@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 Pillow；输入多张图片
+# [OUTPUT]: 命令行工具，把多帧拼成一张联系表图片
+# [POS]: render/ 的检查图件。只拼图，不渲染。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Contact sheet (check many frames in one image): python core/render/sheet.py out.jpg img1 img2 ... [--cols 4] [--w 480]"""
 import sys
 from PIL import Image, ImageDraw

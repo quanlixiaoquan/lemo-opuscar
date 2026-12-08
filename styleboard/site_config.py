@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 styleboard/catalog.json（is_style 判读）、环境变量 OPUSCAR_WEB/OPUSCAR_SITE_MEDIA/OPUSCAR_PROMO/OPUSCAR_FILMS_BASE
+# [OUTPUT]: 提供全站共用常量：仓库与站点地址、影片库地址、本机媒体与影片目录、is_style()
+# [POS]: styleboard/ 的唯一配置源。pages.py、home.py、media.py、serve.py、check_site.py、gallery.py 与 tools/films_repo.sh 都读它。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The site's settings in one place: what a fork or a renamed repository changes, and where this machine keeps what git doesn't.
 # Read by styleboard/pages.py, home.py, media.py, serve.py, check_site.py and gallery.py, and by tools/films_repo.sh. (The README's
 # Markdown, written by build.py, keeps its own SITE_URL beside the code that uses it.)

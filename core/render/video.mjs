@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 page.mjs 与 slot.mjs；依赖 ffmpeg 拼接分段
+// [OUTPUT]: 命令行工具，写 out/video.mp4，带 <out>.lock 防并发写同一输出
+// [POS]: render/ 的视频渲染件。still.mjs 管单帧，它管全片连续渲染。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Render video: node core/render/video.mjs <demo> [--fps 24] [--workers 3] [--q 'k=v'] [--out <demo>/out/video.mp4] [--size 1920x1080]
 // when several films are in production in parallel, use 3 workers (the default); a render on its own can go up to 6
 // each worker has its own browser; JPEG screenshots are piped to ffmpeg; the segments are joined losslessly at the end

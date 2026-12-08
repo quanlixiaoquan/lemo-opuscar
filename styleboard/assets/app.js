@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 media/manifest.json（长片）、media/bench-<lang>.json（工位台）、assets/engines.js（逐帧引擎）、assets/player.js（放映器）、styleboard/anchors.json（旧锚点）
+// [OUTPUT]: 提供 Workbench 首页交互：滚动 scrub 长片、工位卡片浮现、风格页换片、放映室
+// [POS]: styleboard/assets/ 的首页应用脚本。页面结构由 pages.py/home.py 生成，它只负责运行时交互；规则在 DESIGN.md §10。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 /* The Workbench: scroll = the camera moving along the bench. Reads media/manifest.json (the long take, rendered for the site; in the site media).
    html.film: scrubs the long take on a canvas (assets/engines.js), stretches every station's pin frame over a length of scroll,
    swaps in the 2560 stop still when the camera is at rest, and floats that station's cards on the left.

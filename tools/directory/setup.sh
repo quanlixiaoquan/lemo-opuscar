@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖插件内自带的 library/（与 .edition 戳对照）；依赖 $LIB/tools/setup.sh（转交执行）
+# [OUTPUT]: 把内置 library 拷到工作目录（默认 ~/.lemo-opuscar），打印 LIB 路径并转交 setup.sh
+# [POS]: directory 版插件的唯一入口脚本。setup.sh 只搬运内置库，library-setup.sh 管依赖安装。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Lemo-Opuscar skill (plugin directory edition): put the bundled library in its working folder, then print its path.
 #   sh setup.sh                    copy the library that ships with this plugin (when it is new or changed) → LIB=<path>
 #   sh setup.sh deps [voice] [music]

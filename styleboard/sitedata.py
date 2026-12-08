@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 build.py 的风格数据与分类、styleboard/i18n.json 的中文文案、gallery.py 的分类描述
+# [OUTPUT]: 提供 site_data()：categories 与 styles 两张表（工位顺序、双语文案、用途标签），供 home.py、pages.py、media.py 用
+# [POS]: styleboard/ 的数据汇编器。只组装数据，不渲染页面；缺中文文案时直接报错停建。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The site's data, gathered from the library: build.py's styles (styles/*/style.json) and its CATEGORIES, styleboard/i18n.json
 # (use tags, Chinese for the uses, one sentence on each look) and gallery.py (category lines, the "New" line, the feature film).
 # One dict for home.py, pages.py and media.py:

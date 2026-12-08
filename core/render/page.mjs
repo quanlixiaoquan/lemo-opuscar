@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 playwright-core；依赖 serve.mjs 与 browser.mjs
+// [OUTPUT]: 导出 openDemo/server/requireDemo/takeSize/closeServer/ROOT/GL_LOST_HELP/glLost
+// [POS]: render/ 的共享入口。events/readcheck/still/video 四个工具都经它打开 demo 页。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Open a demo page (the repo root is the static server root; film projects outside the library are mounted under /@film/) and wait for window.READY
 // Fail loudly: a JS error in the page, or a failed load of a script (<script>, module import; resourceType script) or of the page itself (document), exits immediately (non-zero).
 // Other types (fetch / xhr / images / fonts…) only print a one-line warning on 404: many demos fetch an optional voices/dur.json and use defaults when it's missing

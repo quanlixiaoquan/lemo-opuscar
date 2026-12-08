@@ -1,3 +1,7 @@
+# [INPUT]: 依赖待发布的站点目录（默认 _site）、site_config.py 的地址常量、styleboard/films_repo.json 的影片清单
+# [OUTPUT]: 发布前校验结论（退出非零即有问题）：双语成对、链接可达、影片媒体齐备、分享图、WCAG 对比度、无本机路径
+# [POS]: styleboard/ 的发布前质检员。CI 在 pages.yml 里跑它；build.py 只生成站点，不校验。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Checks a built site (python3 styleboard/build.py --site _site …) before it is published. CI runs it in .github/workflows/pages.yml;
 # it runs the same way locally:  python3 styleboard/check_site.py _site
 # 1. Every page has its twin in the other language (/x/ ↔ /zh/x/), the right <html lang> and hreflang links to both (404.html carries

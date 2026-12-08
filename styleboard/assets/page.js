@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 assets/player.js、<script id="pg"> 的文案与路径、pages.py 生成的页面结构
+// [OUTPUT]: 提供风格页交互：语言切换、搜索、复制句、安装页签、剧照定位、卡片悬停剪辑
+// [POS]: styleboard/assets/ 的风格页应用脚本。app.js 换片时绑定它；结构由 pages.py 生成。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 /* The Workbench · the pages under the bench (a style page; later OPUSCAR 98 and the thank-you films). Uses assets/player.js.
    The language switch, search (the home page's dialog; picking a style opens its page), the sentence to copy, the install tabs,
    stills that start the film where they were cut, "house lights down" while the first screen's film plays, card clips on hover,

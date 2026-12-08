@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 faster-whisper；读 lines.json 与 voices_dir
+# [OUTPUT]: 命令行工具，写 voices_dir/words.json，退出码 0 通过 / 1 有差异 / 2 未能运行
+# [POS]: tts/ 的校对件。tts.py 与 tts_zh.py 出声，它验读音准不准。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Whisper line-by-line check: python core/tts/asr_check.py lines.json voices_dir [--lang en|zh|ja|ko|auto] [--model base|small|…] [--threshold 0.92]
 Compares each line's text with its transcription (0.6 s of silence is padded on both sides first; short lines are misheard without it) and
 writes per-word timestamps to voices_dir/words.json (for lip sync and line breaks).

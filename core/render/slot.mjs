@@ -1,3 +1,7 @@
+// [INPUT]: 依赖环境变量 RENDER_SLOTS/RENDER_MIN_FREE/RENDER_SLOT_DIR；用锁目录 + 心跳做互斥
+// [OUTPUT]: 导出 acquire/freePct（tryTake 仅供测试）
+// [POS]: render/ 的节流件。video.mjs 在 RENDER_SLOTS 设置时经它取号。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Machine-wide render throttling (optional): at most RENDER_SLOTS full-film renders at a time; queues when a render is already running and free memory is below RENDER_MIN_FREE% (default 30).
 // video.mjs calls it only when RENDER_SLOTS is set; it can also wrap any command: node core/render/slot.mjs -- <command…> (3 slots when RENDER_SLOTS is unset)
 // Environment variables: RENDER_SLOTS (integer ≥1), RENDER_MIN_FREE (0–100), RENDER_SLOT_DIR (lock directory, default <tmp>/lemo-opuscar-render-slots-<uid>, shared by all clones, works with a read-only repo too).

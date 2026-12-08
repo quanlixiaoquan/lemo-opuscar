@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 styles/*/style.json 的字段与分类、ffprobe 读 mp4 时长
+# [OUTPUT]: 写出 catalog.json，刷新 README.md、README.zh-CN.md、styles/README.md、AGENTS.md 的生成部分；--site 时调用 pages.py 生成站点
+# [POS]: styleboard/ 的总装器。pages.py/home.py 只渲染页面，它负责校验风格数据并编排全站生成。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Lemo-Opuscar library data: styles/*/style.json → catalog.json and the generated parts of README.md, README.zh-CN.md, styles/README.md, AGENTS.md;
 # with --site, the GitHub Pages site (styleboard/pages.py and home.py: English at /, Chinese at /zh/; design in styleboard/DESIGN.md).
 # Local:          python3 styleboard/build.py                 (also refreshes each style.json "dur" from its mp4)

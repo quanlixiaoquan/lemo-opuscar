@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 <div class="player"> 标记（data-* 属性）、video/poster/sprite 媒体、localStorage（音量记忆）
+// [OUTPUT]: 提供 OCPlayer：播放/章节/键盘控制、oc:state/oc:idle/oc:chapter 事件、window.OCPlayer
+// [POS]: styleboard/assets/ 的通用放映器组件。风格页、OPUSCAR 98、感谢片共用；无 JS 时退回浏览器原生控件。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 /* The Workbench projector: one component for every film on the site.
    - a style page: one film;  - OPUSCAR 98: 98 chapters on the ruler;  - the thank-you films: several players on one page.
    Markup (written by styleboard/pages.py; without JS the browser's own controls stay):

@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 styles/*/*.mp4 成片与 .release/films/*.mp4、ffmpeg/ffprobe
+# [OUTPUT]: 在 .release/web/ 生成 720p web cut（libx264，AAC 直拷或重编码）
+# [POS]: tools/ 的唯一 web cut 制作器。web_cuts.sh 产出画廊播放文件，films_repo.sh 再同步它们。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # 720p web cuts for the gallery (served by GitHub Pages as video/mp4, which Safari needs).
 # A cut is made when it doesn't exist yet or when its film is newer; a failing ffmpeg stops the run with exit 1.
 cd "$(dirname "$0")/.."

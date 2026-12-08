@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# [INPUT]: 依赖 google/fonts 指定提交的字体文件、SHA-256 校验、OPUSCAR_FONT_CACHE 环境变量
+# [OUTPUT]: 提供 path()：返回本地已校验的字体路径，首次下载并校验
+# [POS]: styleboard/fonts/ 的字体供应器。home.py、pages.py 与 art/readme.mjs 通过它取字体；OFL 文本文件在旁。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Fonts too big to keep in the repository: downloaded on first use, checked, kept in a cache.
 
 Each one is pinned to a single commit of google/fonts and to its SHA-256, so every machine draws with the same file.

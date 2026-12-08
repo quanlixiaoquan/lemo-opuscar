@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 three 与 three/addons 后期模块；调用方传入 renderer/scene/camera
+// [OUTPUT]: 导出 makePost，MSAA+GTAO+物理景深+泛光+色调映射后期链
+// [POS]: three/ 的唯一文件。post/crt.js 管 2D 录像带质感，它管 3D 场景后期。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Post: scene → (MSAA + depth) → [GTAO ambient occlusion] → physical depth of field (CoC∝|1/f−1/z|, spiral sampling) → bloom → grade/vignette → tone mapping
 // makePost(renderer, scene, camera, w, h, { ssaa: 2, ao: true }): ssaa is the internal supersampling factor (the canvas is shown at CSS size; the browser scales it down when capturing)
 import * as THREE from 'three';

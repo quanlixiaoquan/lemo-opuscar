@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 styleboard/media.py 的媒体目录与 styleboard/site_config.py 的 MEDIA 路径、GitHub CLI（gh，供 --upload）
+# [OUTPUT]: 把站点媒体打成 .release/site-media.tar，供 pages.yml 下载解包
+# [POS]: tools/ 的唯一站点媒体打包器。site_media.sh 管画廊媒体，web_cuts.sh 管单片 web cut。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The site's media as one tar for the "site-media" release, which .github/workflows/pages.yml downloads and unpacks before the build.
 # What goes in: everything in the media folder (styleboard/media.py's posters, stills, sprites and meta.json per film, OPUSCAR 98's
 # frames, legacy/stills at the old addresses, labels.json) and the home page's long take beside them (manifest.json, vid/, still/,

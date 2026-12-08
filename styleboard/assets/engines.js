@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 media/manifest.json 的 engine 选择（img|video）、canvas、逐帧图片或分段 MP4
+// [OUTPUT]: 提供 ImgEngine/VideoEngine：draw(f)/has(f)/stats()，cover-fit 绘帧
+// [POS]: styleboard/assets/ 的逐帧引擎库。app.js 通过它 scrub 长片；不直接碰 DOM。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 /* Scrub engines for the Workbench: draw frame f of the long take into a <canvas>, cover-fitted.
    Two ways, same interface, picked by media/manifest.json ("engine") or ?engine=img|video:
    - ImgEngine: one image per frame (webp/avif), fetched coarse-to-fine around where the camera is, decoded off the main thread

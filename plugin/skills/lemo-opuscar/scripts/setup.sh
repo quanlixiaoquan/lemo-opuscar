@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 git（sparse clone）、LEMO_OPUSCAR_HOME 或当前检出；依赖 $LIB 内的 package.json 与 requirements 文件
+# [OUTPUT]: 找到或装好风格库（sparse clone main 分支），打印 LIB 路径；deps 装包，demo 取单风格 demo 源
+# [POS]: lemo-opuscar skill 的唯一 library 安装器。setup.sh 找库装包，SKILL.md 只给流程。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Lemo-Opuscar skill: find or install the style library, then print its path.
 #   sh setup.sh                    library ready? (clone on first run, update later) → which package tiers are installed, LIB=<path>
 #   sh setup.sh deps [voice] [music]

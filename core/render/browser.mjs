@@ -1,3 +1,7 @@
+// [INPUT]: 依赖环境变量 PLAYWRIGHT_CHROME、LEMO_ANGLE；浏览器本体由 playwright 定位
+// [OUTPUT]: 导出 EXE/ARGS/GL_LOST_HELP/WATCH_GL_LOST/glLost/warnIfSoftwareGL
+// [POS]: render/ 的浏览器参数件。page.mjs 用它启动 Chromium 并检测 WebGL 丢失。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Launch arguments for headless Chrome. Finding the browser itself is left to playwright, matched to its version (the chromium-headless-shell installed by npm run);
 // to use a different executable: PLAYWRIGHT_CHROME=/path/to/chrome-headless-shell
 // GPU: on macOS, Metal explicitly (on newer headless-shell, --use-angle=gl falls back to SwiftShader software rendering, ~6x slower);

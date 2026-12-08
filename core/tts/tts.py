@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 kokoro-onnx/espeak-ng/numpy/soundfile；读 lines.json；模型文件 kokoro-v1.0.onnx/voices-v1.0.bin 需另行下载
+# [OUTPUT]: 命令行工具，写 out_dir/<id>.wav 与 dur.json
+# [POS]: tts/ 的离线语音件。tts_zh.py 是在线版，两者输入输出布局相同。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Kokoro offline voice: python core/tts/tts.py lines.json out_dir
 lines.json = [{"id":..., "text":..., "voice":"bm_george", "speed":0.92, "lang":"en-us"}, ...]
   Defaults: voice=af_bella, speed=0.92, lang=en-us. For Chinese use "lang":"cmn" with a zf_*/zm_* voice (works offline, plain timbre).

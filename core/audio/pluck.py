@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 numpy/scipy/numba；依赖 sfx.py 的 SR
+# [OUTPUT]: 导出 pluck/strum/midi，单声道 float32 @ SR
+# [POS]: audio/ 的物理建模件。sampler.py 管采样乐器，它管拨弦合成。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Physically modelled plucked strings (extended Karplus-Strong digital waveguide) + modal synthesis (kalimba / music box). Returns mono float32 @ SR.
 
     from core.audio import pluck as P

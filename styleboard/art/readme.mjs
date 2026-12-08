@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 styles/<slug>/poster.jpg、styleboard/art/readme.json 的版式约定、站点媒体（长台剧照）、playwright-core、ffmpeg、cwebp、字体（经 fonts/fetch.py）
+// [OUTPUT]: 生成 docs/readme/ 的全部 README 配图：封面、15 个工位头图、风格卡片、OPUSCAR 98、感谢卡、结尾板
+// [POS]: styleboard/art/ 的 README 配图渲染器。build.py 只写引用它的 Markdown；增量键在 docs/readme/manifest.json。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // The README's pictures, in the Workbench look of the site (a long oak bench in a night studio, one lamp per station):
 //   docs/readme/cover-<lang>.webp               the cover: 4 s of the long take's opening (OPUSCAR in wood type), seamless loop
 //   docs/readme/station-<NN>-<lang>-<theme>.webp one header per category: its station on the bench, number and name in the dark

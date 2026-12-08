@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 site_config.py、gallery.py 的共用文案、styleboard/fonts/fetch.py 提供的字体子集
+# [OUTPUT]: 生成站点首页（Workbench，长台漫游）：index.html（中英双语），含搜索、工位、卡片与字体
+# [POS]: styleboard/ 的首页渲染器。被 pages.py 的 build_site() 调用；其余页面在 pages.py。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The Workbench (电影工坊), the site's home page: English at <site>/index.html, Chinese at <site>/zh/index.html. Called by pages.py's
 # build_site() (python3 styleboard/build.py --site …). Markup, words and fonts only: the long take it scrubs (frames, station stills,
 # cards' thumbnails and clips, media/manifest.json) is in the site's media (tools/site_media.sh); the pages under the bench are pages.py's.

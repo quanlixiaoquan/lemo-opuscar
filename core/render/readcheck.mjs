@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 page.mjs；读 demo 页的 window.TEXTS(t) 与 window.DUR
+// [OUTPUT]: 命令行工具，朗读时长自检，退出码 0 通过 / 1 有失败 / 2 未能检查
+// [POS]: render/ 的自检件。只读文字框，不画图。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Reading-time self-check: node core/render/readcheck.mjs <demo> [--q 'k=v'] [--step 0.04] [--latin-cps 15] [--cjk-cps 4.5] [--pad 1.5] [--min 1.5] [--size 1920x1080]
 // Page contract: window.TEXTS(t) → [{id, text, x0, y0, x1, y1}]: every piece of text visible on screen at t seconds and its screen box (pixels, viewport the same as --size, default 1920×1080).
 //   id identifies "this block of text" (a number or a string); if the text under the same id changes, it counts as a new piece and timing restarts. Don't report the subtitle bar: its hold is set by the .srt.

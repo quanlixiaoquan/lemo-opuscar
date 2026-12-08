@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 page.mjs 的 openDemo/closeServer/requireDemo/takeSize；读 demo 页的 window.DUR/window.EV
+// [OUTPUT]: 命令行工具，写 <demo>/events.json（或 --out 指定处）
+// [POS]: render/ 的事件导出件。只读时间线，不画图。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Export sound-effect events: node core/render/events.mjs <demo> [--q 'content=content_alt.json'] [--out <file>] [--size 1920x1080]
 // Writes <demo>/events.json by default; with different content, pass parameters to the page with --q and write elsewhere with --out, so the main film's event list isn't overwritten
 import fs from 'fs'; import path from 'path';

@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 site_config.py 的 BASE_PATH、待预览的已建站点目录（默认 _site）
+# [OUTPUT]: 提供本地预览 HTTP 服务：支持 Range 分段取片、未知地址回 404.html、站点子路径
+# [POS]: styleboard/ 的本地预览服务器。只用于开发预览；不用 python3 -m http.server 替代。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Local preview of the built site. Use this, not python3 -m http.server: films need byte ranges (http.server answers every request
 # with the whole file, so a browser can't seek into a film it hasn't downloaded), any unknown address gets 404.html as on GitHub Pages,
 # and the site's own path (/lemo-opuscar/…, from site_config.BASE_PATH) works too, which 404.html's <base> needs.

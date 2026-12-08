@@ -1,3 +1,7 @@
+// [INPUT]: 依赖无
+// [OUTPUT]: 导出 clamp/lerp/seg/ss/eio/eo/ei/back/spring/mulberry/hash/vnoise/TAU/monotone/track/env
+// [POS]: core/ 的共享小工具库。风格脚本与渲染器都直接引用它。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // General small helpers: deterministic random, interpolation, easing
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const lerp = (a, b, t) => a + (b - a) * t;

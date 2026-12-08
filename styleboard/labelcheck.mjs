@@ -1,3 +1,7 @@
+// [INPUT]: 依赖已建站点的本地预览（serve.py）、media/search.json 的风格列表、playwright-core 的 Chromium
+// [OUTPUT]: 写出 label-rects.json：每风格页标签与顶栏每行文字在 1280×720 帧中的矩形
+// [POS]: styleboard/ 的标签位置测量器。产出供 media.py --labels 读，定每页遮罩深度。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Where each style page's text sits on its film: every line of the label and of the top bar, as rectangles in the film's 1280 x 720
 // frame, both languages, into a JSON that `python3 styleboard/media.py --labels` reads. media.py then measures them on the poster
 // (WCAG contrast under the scrim) and gives the pages that need it a deeper pool under the label or a darker band under the top bar.

@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 assets/player.js（放映器）、opuscar98 的 98 章数据（<script id="pg">）、DESIGN.md §10
+// [OUTPUT]: 提供 OPUSCAR 98 末端工位交互：剧场/角落停靠、章节书、十年标尺、复制提示词
+// [POS]: styleboard/assets/ 的 OPUSCAR 98 页脚本。只在 opuscar98 页生效；放映本身在 player.js。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 /* The Workbench · OPUSCAR 98 (opuscar98/): the end of the bench. Uses assets/player.js (chapters, controls under the picture).
    The player sits on the projector's throw in the frame (rest). Playing grows it off the wall into the room while the lights go down
    (theatre). Scrolling into the book while it plays sends it to the corner (dock), with the film it is on, "loop this film" and ×;

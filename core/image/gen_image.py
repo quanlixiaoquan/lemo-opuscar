@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# [INPUT]: 依赖用户已登录的 Codex CLI（codex exec + image_gen）
+# [OUTPUT]: 命令行工具，保存 <out>/<name>_<date-time>.png 并打印路径
+# [POS]: image/ 的唯一文件。库内无图像模型，它是外接生图工具的驱动。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Generate one image with the Codex CLI's built-in image tool (image_gen), for the styles that draw with an image generator.
 
 The library has no image model of its own. This script drives the user's Codex CLI, signed in to an account that can

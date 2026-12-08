@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 page.mjs；读 demo 页的 window.READY/window.render(t)
+// [OUTPUT]: 命令行工具，按时刻截图写 stills/*.jpg
+// [POS]: render/ 的静帧件。video.mjs 管连续渲染，它管单帧抽查。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Render stills: node core/render/still.mjs <demo> <t> [<t> ...] [--range a:b:step] [--q 'k=v&..'] [--prefix t_] [--out dir] [--size 1920x1080]
 // <demo> = the folder that holds index.html (e.g. styles/<slug>/demo, films/<name>); the page must expose window.READY and window.render(t).
 // A page error or a 404 on a required file exits immediately (non-zero); giving no time points is a usage error

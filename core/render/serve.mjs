@@ -1,3 +1,7 @@
+// [INPUT]: 依赖 Node http；只监听 127.0.0.1
+// [OUTPUT]: 导出 serve/pageURL/resolveRequest
+// [POS]: render/ 的静态服务器件。page.mjs 用它给 demo 页提供 ES 模块加载。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 // Minimal static server (ES modules can't load over file://). Listens on 127.0.0.1 only; requests must fall inside the root (or the film folder mounted at /@film/).
 import http from 'http'; import fs from 'fs'; import path from 'path';
 // all text types declare UTF-8: if a page forgets <meta charset>, Chinese text still won't turn into mojibake

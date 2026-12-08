@@ -1,4 +1,8 @@
 #!/bin/sh
+# [INPUT]: 依赖 library 内的 package.json、package-lock.json、requirements*.txt；依赖 node、Python 3.11+、uv（可选）
+# [OUTPUT]: 报告缺失工具与已装层级；deps 安装 core/voice/music 三层包进 library 内
+# [POS]: directory 版 library 的唯一依赖安装器。library-setup.sh 装包，setup.sh 只搬运。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # Lemo-Opuscar library (plugin directory edition): check the tools and install packages. Run from anywhere.
 #   sh tools/setup.sh                       report what is missing and which package tiers are installed → LIB=<path>
 #   sh tools/setup.sh deps [voice] [music]  install packages: core = Node packages, headless browser, Python core tier;

@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 edge-tts 与 ffmpeg；需要联网；读 lines.json
+# [OUTPUT]: 命令行工具，写 out_dir/<id>.wav 与 dur.json，mp3 缓存在 out_dir/.cache/
+# [POS]: tts/ 的在线语音件。tts.py 是离线版，两者输入输出布局相同。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """edge-tts voice (Microsoft neural voices; first choice for Chinese, reads other languages too):
     python core/tts/tts_zh.py lines.json out_dir [--voice zh-CN-XiaoxiaoNeural] [--rate +0%] [--pitch +0Hz]
 lines.json = [{"id":..., "text":..., "voice":"zh-CN-YunxiNeural", "rate":"+10%", "pitch":"-2Hz", "say":"..."}, ...]

@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 720p 影片（site_config.WEB）、海报、styleboard/labelcheck.mjs 产出的 label-rects.json、ffprobe/ffmpeg
+# [OUTPUT]: 生成站点媒体包：每风格海报/剧照/标尺雪碧图/meta.json、首页卡片缩略图与悬停剪辑、labels.json
+# [POS]: styleboard/ 的媒体工场。build.py 只读媒体从不生成；tools/site_media.sh 打包它产出的包。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 # The site's media, made from the 720p films and the posters and remade only when a source changes (a signature per film in
 # <media>/films/<id>/meta.json, from the contents of its sources, so another checkout or machine doesn't remake them). Not in git:
 # tools/site_media.sh packs <media> for the site-media release; styleboard/build.py --site reads it (and never makes it).

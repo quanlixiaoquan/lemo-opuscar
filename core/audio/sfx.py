@@ -1,3 +1,7 @@
+# [INPUT]: 依赖 numpy/scipy
+# [OUTPUT]: 导出 SR=48000 与程序化音效/混音函数，全部返回单声道 float32
+# [POS]: audio/ 的共享底座。pluck.py 与 sampler.py 都读它的 SR。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """Procedural sound effects and mixing tools (numpy/scipy). Every function returns mono float32 @ SR."""
 import numpy as np
 from scipy.signal import butter, sosfilt
